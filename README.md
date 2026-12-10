@@ -1,7 +1,3 @@
-<p align="center">
-  <img src="./cosmic-banner.png" width="100%" alt="Uma figura diante do desconhecido cósmico">
-</p>
-
 <p align="center"><img src="./terminal.svg" width="720" alt="terminal: whoami"></p>
 
 ```text

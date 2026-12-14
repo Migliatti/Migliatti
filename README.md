@@ -10,7 +10,7 @@
 │  ▸ estudos    projetos pessoais de back-end: APIs REST, SQL,       │
 │               testes automatizados, n8n (estudo, não experiência   │
 │               profissional)                                        │
-│  ▸ próximo    engenharia de IA a partir de uma base de back-end    │
+│  ▸ próximo    vaga de back-end júnior ou estágio em são paulo      │
 │                                                                    │
 └────────────────────────────────────────────────────────────────────┘
 ```

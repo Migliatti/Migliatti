@@ -1,58 +1,28 @@
 <p align="center"><img src="./terminal.svg" width="720" alt="terminal: whoami"></p>
 
-```text
-┌─ [1] sobre.md ─────────────────────────────────────────────────────┐
-│                                                                    │
-│  ▸ trabalho   suporte e implementação de TI desde jun/2025         │
-│               windows · microsoft 365 · acesso remoto · redes      │
-│  ▸ automação  rotinas em powershell, com apoio de IA sob minha     │
-│               orientação                                           │
-│  ▸ estudos    projetos pessoais de back-end: APIs REST, SQL,       │
-│               testes automatizados, n8n (estudo, não experiência   │
-│               profissional)                                        │
-│  ▸ próximo    vaga de back-end júnior ou estágio em são paulo      │
-│                                                                    │
-└────────────────────────────────────────────────────────────────────┘
-```
+**Automação e operações com IA, em formação.** Sou Analista de Implementação e Helpdesk desde junho de 2025 e estudo Ciência da Computação em São Paulo. Busco estágio ou vaga júnior em automação de processos e integrações. Back-end também me interessa.
 
-```text
-┌─ [2] stack ────────────────────────────────────────────────────────┐
-│                                                                    │
-│  linguagens   typescript  node.js  python  sql                     │
-│  dados        postgresql  sqlite                                   │
-│  web/api      apis rest  react                                     │
-│  qa/infra     playwright  docker  git                              │
-│  automação    n8n                                                  │
-│                                                                    │
-└────────────────────────────────────────────────────────────────────┘
-```
+No trabalho, cuido de Windows, Microsoft 365, acesso remoto e redes, e automatizo rotinas com PowerShell, com apoio de IA sob minha orientação.
 
 ### `$ ls ~/projetos --destaque`
 
-| `nome` | `descrição` |
-|---|---|
-| [`backend-challenge/`](https://github.com/Migliatti/backend-challenge) | Processador de transações de apostas (BET, WIN, LOSS, REFUND, ROLLBACK) com saldo, ledger e processamento assíncrono em fila. Solução de desafio técnico. |
-| [`observatorio/`](https://github.com/Migliatti/observatorio) | Coleta dados astronômicos públicos, guarda o histórico em Postgres e serve por API própria. |
-| [`atendimento-sp156-dados/`](https://github.com/Migliatti/atendimento-sp156-dados) | Análise em Python e SQL de cerca de 484 mil pedidos públicos do SP156 (jul a set/2026). Projeto de estudo. |
-| [`n8n-support-triage/`](https://github.com/Migliatti/n8n-support-triage) | Workflow n8n que valida e classifica chamados de TI (categoria, prioridade e SLA). |
-| [`qa-playwright-demo/`](https://github.com/Migliatti/qa-playwright-demo) | Testes de UI e API com Playwright e TypeScript, com CI no GitHub Actions. Projeto de estudo. |
+| projeto | o que faz | com |
+|---|---|---|
+| [n8n-support-triage](https://github.com/Migliatti/n8n-support-triage) | Valida chamados de TI por webhook e define categoria, prioridade e SLA | n8n, JavaScript |
+| [triagem-de-orcamento](https://github.com/Migliatti/triagem-de-orcamento) | Valida pedidos de orçamento, barra duplicados e cobra resposta no prazo (empresa fictícia) | Python, n8n, SQLite |
+| [relogio-do-lead](https://github.com/Migliatti/relogio-do-lead) | Lê cópias de e-mails de portais imobiliários, gera alertas ao corretor e mede o tempo de resposta (exemplo fictício) | JavaScript, n8n |
+| [atendimento-sp156-dados](https://github.com/Migliatti/atendimento-sp156-dados) | Analisa cerca de 484 mil pedidos públicos do SP156 (jul a set/2026) | Python, SQL |
+| [backend-challenge](https://github.com/Migliatti/backend-challenge) | Processa transações de apostas com ledger, idempotência e fila (desafio técnico) | TypeScript, Postgres, SQS |
+| [qa-playwright-demo](https://github.com/Migliatti/qa-playwright-demo) | 25 testes de UI e API com CI | Playwright, TypeScript |
 
-```text
-$ ls ~/projetos/outros
-labreserve/  relogio-do-lead/  triagem-de-orcamento/  grimoire/  kepler-lab/
-```
+São projetos de estudo e desafios técnicos, feitos com apoio de agentes de IA. Não são experiência profissional.
+
+Outros: [observatorio](https://github.com/Migliatti/observatorio) · [grimoire](https://github.com/Migliatti/grimoire) · [labreserve](https://github.com/Migliatti/labreserve)
+
+### `$ cat proximo-passo.txt`
+
+A partir de janeiro de 2027 sigo um [roteiro público de 12 degraus](https://github.com/Migliatti/studies): Python, SQL, n8n e IA, construindo um classificador de pedidos. Um dos degraus é comparar a IA com uma regra simples e medir se ela ajuda.
 
 ### `$ contato`
 
-```text
-┌─ [3] links ────────────────────────────────────────────────────────┐
-│  portfólio  migliatti.vercel.app/pt                                │
-│  linkedin   linkedin.com/in/gabriel-migliatti                      │
-└────────────────────────────────────────────────────────────────────┘
-```
-
-[`[ abrir portfólio ]`](https://migliatti.vercel.app/pt) &nbsp; [`[ abrir linkedin ]`](https://www.linkedin.com/in/gabriel-migliatti)
-
-```text
--- NORMAL --                                    :q para sair  ▌
-```
+[portfólio](https://migliatti.vercel.app/pt) · [linkedin](https://www.linkedin.com/in/gabriel-migliatti)

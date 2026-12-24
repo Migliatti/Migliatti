@@ -14,11 +14,11 @@
 <text x='360' y='23' fill='#8b949e' text-anchor='middle' style='font-size:13px'>migliatti@github: ~</text>
 <text x='24' y='70' fill='#8B7CF6' clip-path='url(#c0)'>$ whoami</text>
 <text x='24' y='96' fill='#e6edf3' clip-path='url(#c1)'>> Gabriel Migliatti</text>
-<text x='24' y='122' fill='#e6edf3' clip-path='url(#c2)'>> back-end júnior em formação</text>
+<text x='24' y='122' fill='#e6edf3' clip-path='url(#c2)'>> automação e operações com IA, em formação</text>
 <text x='24' y='148' fill='#e6edf3' clip-path='url(#c3)'>> analista de implementação &amp; helpdesk</text>
 <text x='24' y='174' fill='#e6edf3' clip-path='url(#c4)'>> estudante de ciência da computação</text>
 <text x='24' y='200' fill='#8B7CF6' clip-path='url(#c5)'>$ cat stack.txt</text>
-<text x='24' y='226' fill='#7ee787' clip-path='url(#c6)'>> typescript · node.js · python · sql</text>
-<text x='24' y='252' fill='#7ee787' clip-path='url(#c7)'>> postgresql · sqlite · react · docker · n8n</text>
+<text x='24' y='226' fill='#7ee787' clip-path='url(#c6)'>> n8n · sql · apis rest · python</text>
+<text x='24' y='252' fill='#7ee787' clip-path='url(#c7)'>> typescript · node.js · postgresql · docker</text>
 <text x='24' y='278' fill='#8B7CF6'>$</text><rect class='cur' x='40' y='262' width='10' height='20' fill='#8B7CF6'/>
 </svg>

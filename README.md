@@ -2,7 +2,7 @@
 
 **Automação e operações com IA, em formação.** Sou Analista de Implementação e Helpdesk desde junho de 2025 e estudo Ciência da Computação em São Paulo. Busco estágio ou vaga júnior em automação de processos e integrações. Back-end também me interessa.
 
-No trabalho, cuido de Windows, Microsoft 365, acesso remoto e redes, e automatizo rotinas com PowerShell, com apoio de IA sob minha orientação.
+No trabalho, cuido de Windows, Microsoft 365, acesso remoto e redes, e uso IA para escrever scripts PowerShell de rotina.
 
 ### `$ ls ~/projetos --destaque`
 
@@ -15,7 +15,7 @@ No trabalho, cuido de Windows, Microsoft 365, acesso remoto e redes, e automatiz
 | [backend-challenge](https://github.com/Migliatti/backend-challenge) | Processa transações de apostas com ledger, idempotência e fila (desafio técnico) | TypeScript, Postgres, SQS |
 | [qa-playwright-demo](https://github.com/Migliatti/qa-playwright-demo) | 25 testes de UI e API com CI | Playwright, TypeScript |
 
-São projetos de estudo e desafios técnicos, feitos com apoio de agentes de IA. Não são experiência profissional.
+São projetos de estudo e desafios técnicos, com código escrito por agentes de IA. Não são experiência profissional.
 
 Outros: [observatorio](https://github.com/Migliatti/observatorio) · [grimoire](https://github.com/Migliatti/grimoire) · [labreserve](https://github.com/Migliatti/labreserve)
 

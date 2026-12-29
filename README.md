@@ -11,11 +11,11 @@ No trabalho, cuido de Windows, Microsoft 365, acesso remoto e redes, e uso IA pa
 | [n8n-support-triage](https://github.com/Migliatti/n8n-support-triage) | Valida chamados de TI por webhook e define categoria, prioridade e SLA | n8n, JavaScript |
 | [relogio-do-lead](https://github.com/Migliatti/relogio-do-lead) | Lê cópias de e-mails de portais imobiliários, gera alertas ao corretor e mede o tempo de resposta (exemplo fictício) | JavaScript, n8n |
 | [atendimento-sp156-dados](https://github.com/Migliatti/atendimento-sp156-dados) | Analisa cerca de 484 mil pedidos públicos do SP156 (jul a set/2026) | Python, SQL |
-| [grimoire](https://github.com/Migliatti/grimoire) | Catálogo de skills e workflows reutilizáveis para agentes de IA (Claude Code, Codex) | Python, Markdown |
+| [triagem-de-orcamento](https://github.com/Migliatti/triagem-de-orcamento) | Recebe pedidos de orçamento, valida, detecta duplicados e lembra quem não respondeu (dados fictícios) | Python, n8n, SQLite |
 
 São projetos de estudo, com código escrito por agentes de IA. Não são experiência profissional.
 
-Outros: [observatorio](https://github.com/Migliatti/observatorio) · [labreserve](https://github.com/Migliatti/labreserve)
+Outros: [observatorio](https://github.com/Migliatti/observatorio) · [labreserve](https://github.com/Migliatti/labreserve) · [grimoire](https://github.com/Migliatti/grimoire)
 
 ### `$ cat proximo-passo.txt`
 
